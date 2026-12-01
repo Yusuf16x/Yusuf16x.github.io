@@ -37,7 +37,7 @@
     border-radius: 7px;
     background-color: rgb(83, 152, 255);
     height: 65px;
-    width: 17%;
+    width: 12%;
 }
 
 .kutu6 {
@@ -48,7 +48,7 @@
      border-radius: 7px;
     background-color: rgb(83, 152, 255);
     height: 65px;
-    width: 17%;
+    width: 15%;
 }
 
 .kutu7 {
@@ -59,7 +59,7 @@
      border-radius: 7px;
     background-color: rgb(83, 152, 255);
     height: 65px;
-    width: 17%;
+    width: 15%;
 }
 
 .kutu8 {
@@ -70,10 +70,10 @@
      border-radius: 7px;
     background-color: rgb(83, 152, 255);
     height: 65px;
-    width: 17%;
+    width: 15%;
 }
 .kutu5:hover {
-    background-color: rgb(34, 34, 255);
+    background-color: rgb(21, 119, 247);
 
 }
 .kutu6:hover {
